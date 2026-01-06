@@ -1,0 +1,3 @@
+[submodule "mujoco-demo"]
+	path = mujoco-demo
+	url = https://github.com/vmanoj1996/mujoco-demo/
