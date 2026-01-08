@@ -1,4 +1,4 @@
-<mujoco model="floating_surface">
+<mujoco model="wb_scene">
   <statistic center="0 0 1" extent="2"/>
 
   <asset>
