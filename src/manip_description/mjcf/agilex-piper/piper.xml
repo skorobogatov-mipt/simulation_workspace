@@ -1,4 +1,4 @@
-<mujoco model="piper_model">
+<mujoco model="piper">
     <compiler angle="radian" meshdir="assets"/>
 
     <option integrator="implicitfast" cone="elliptic" impratio="10"/>
