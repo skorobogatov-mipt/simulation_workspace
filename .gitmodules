@@ -4,3 +4,6 @@
 [submodule "src/simulation_api"]
 	path = src/simulation_api
 	url = https://saladwithgrass:y8FK25CB_mGR74jKmV4h@wavegit.mipt.ru/starkit.edu/simulation_api.git
+[submodule "src/starkit_msgs"]
+	path = src/starkit_msgs
+	url = https://saladwithgrass:y8FK25CB_mGR74jKmV4h@wavegit.mipt.ru/starkit/starkit_msgs.git
