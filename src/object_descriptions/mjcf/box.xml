@@ -1,0 +1,9 @@
+<mujoco model="box">
+    <statistic center="0 0 1" extent="2"/>
+
+    <worldbody>
+        <body name="red_box" pos="0 0 0">
+            <geom name="red_box_geom" pos="0 0 0" type="box" size="0.025 0.025 0.025" />
+        </body>
+    </worldbody>
+</mujoco>
