@@ -6,7 +6,7 @@ import shutil
 GENERATED_PATH = './generated/'
 
 POSSIBLE_SIZES = {
-    'small' : [0.006, 0.01, 0.01],
+    'small' : [0.01, 0.025, 0.01],
     'medium': [0.015, 0.05, 0.05],
     'big'   : [0.025, 0.15, 0.1]
 }
@@ -35,7 +35,7 @@ BARCODE_SHRINKAGE = 0.9
 
 
 def generate_name(size_name, r_id, g_id, b_id, barcode):
-    return f'pack_{size_name}_id{barcode}_rgb{r_id}{g_id}{b_id}.xml'
+    return f'pack_{size_name}_id{barcode}_rgb{r_id}{g_id}{b_id}'
 
 def list_to_str(lst:list):
     result = ''
@@ -74,15 +74,14 @@ def generate_xml(template:ET.ElementTree, name, size, rgb, barcode_id):
     # set barcode size and position
     bar_geom = geoms[1]
     assert bar_geom.attrib['name'] == 'barcode_geom'
-    bar_geom.attrib['pos'] = f'0 0 {size[2]+0.001}'
+    bar_geom.attrib['pos'] = f'0 0 {size[2]/9}' # DO NOT TOUCH 9. ITS GOOD
     bar_size = [BARCODE_SHRINKAGE*dim for dim in size]
-    bar_size[2] = 1
     tmp = bar_size[0]
     bar_size[0] = bar_size[1]
     bar_size[1] = tmp
     bar_geom.attrib['size'] = list_to_str(bar_size)
-    with open(GENERATED_PATH+name, 'wb') as out:
-        print(f'saving to {GENERATED_PATH+name}')
+    with open(GENERATED_PATH+name+'.xml', 'wb') as out:
+        print(f'saving to {GENERATED_PATH+name}.xml')
         result.write(out)
 
 def main():

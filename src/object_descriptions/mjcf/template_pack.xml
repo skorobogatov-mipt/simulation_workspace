@@ -1,7 +1,13 @@
 <mujoco model="box">
+    <compiler angle="radian"/>
     <statistic center="0 0 1" extent="2"/>
     <asset>
-        <texture name="barcode_texture" type="2d" file="assets/barcode1.png"/>
+        <texture 
+            name="barcode_texture" 
+            type="2d" 
+            file="assets/barcode1.png"
+            
+        />
         <material name="barcode_material" texture="barcode_texture" />
     </asset>
     <worldbody>
@@ -14,9 +20,9 @@
             />
             <geom name="barcode_geom"
                 pos="0 0 0.051"
-                type="plane"
-                size="0.045 0.012 1"
-                euler="0 0 -90"
+                type="box"
+                size="0.12 0.023 0.05"
+                euler="0 0 -1.5755"
                 material="barcode_material"
             />
         </body>
