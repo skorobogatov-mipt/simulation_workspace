@@ -1,0 +1,13 @@
+<mujoco model="pack_medium_id3_rgb022.xml">
+    <statistic center="0 0 1" extent="2" />
+    <asset>
+        <texture name="barcode_texture" type="2d" file="../assets/barcode3.png" />
+        <material name="barcode_material" texture="barcode_texture" />
+    </asset>
+    <worldbody>
+        <body name="pack_medium_id3_rgb022.xml" pos="0 0 0">
+            <geom name="pack_geom" pos="0 0 0" type="box" size="0.015 0.05 0.05 " rgba="0.5 0.6 0.4 1 " />
+            <geom name="barcode_geom" pos="0 0 0.051000000000000004" type="plane" size="0.045000000000000005 0.0135 1 " euler="0 0 -90" material="barcode_material" />
+        </body>
+    </worldbody>
+</mujoco>
