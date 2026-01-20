@@ -16,6 +16,8 @@
                 type="cylinder"
                 size="0.025 0.04"
                 rgba="0.94 0.77 0.44 1"
+                mass="0.005"
+                friction="1 1 1"
             />
         </body>
     </worldbody>
