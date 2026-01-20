@@ -7,7 +7,7 @@
     </asset>
     <worldbody>
         <body name="cylinder_thin_long_rgb020" pos="0 0 0">
-            <geom name="cylinder_geom" pos="0 0 0" type="cylinder" size="0.01 0.06 " rgba="0.5 0.6 0.2 1 " />
+            <geom name="cylinder_geom" pos="0 0 0" type="cylinder" size="0.01 0.04 " rgba="0.5 0.6 0.2 1 " mass="0.005" friction="1 1 1" />
         </body>
     </worldbody>
 </mujoco>
