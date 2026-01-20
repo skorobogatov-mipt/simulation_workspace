@@ -7,14 +7,14 @@ GENERATED_PATH = './generated_cylinders/'
 
 POSSIBLE_RADIUS = {
     'thin' : 0.01,
-    'thick': 0.025,
-    'GIRTHY'   : 0.033
+    'thick': 0.015,
+    'GIRTHY'   : 0.02
 }
 
 POSSIBLE_LENGTH = {
     'short' : 0.02,
-    'average' : 0.04,
-    'long' : 0.06
+    'average' : 0.03,
+    'long' : 0.04
 }
 
 
