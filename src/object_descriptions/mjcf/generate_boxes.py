@@ -3,7 +3,7 @@ import xml.etree.ElementTree as ET
 from copy import deepcopy
 import shutil
 
-GENERATED_PATH = './generated/'
+GENERATED_PATH = './generated_boxes/'
 
 POSSIBLE_SIZES = {
     'small' : [0.01, 0.025, 0.01],
@@ -35,7 +35,7 @@ BARCODE_SHRINKAGE = 0.9
 
 
 def generate_name(size_name, r_id, g_id, b_id, barcode):
-    return f'pack_{size_name}_id{barcode}_rgb{r_id}{g_id}{b_id}'
+    return f'box_{size_name}_id{barcode}_rgb{r_id}{g_id}{b_id}'
 
 def list_to_str(lst:list):
     result = ''
@@ -62,7 +62,7 @@ def generate_xml(template:ET.ElementTree, name, size, rgb, barcode_id):
     pack_body.attrib['name'] = name
 
     geoms = pack_body.findall('geom')
-    assert len(geoms) == 2
+    # assert len(geoms) == 2
 
     # set size
     pack_geom = geoms[0]
@@ -72,14 +72,15 @@ def generate_xml(template:ET.ElementTree, name, size, rgb, barcode_id):
     pack_geom.attrib['rgba'] = list_to_str(rgba)
 
     # set barcode size and position
-    bar_geom = geoms[1]
-    assert bar_geom.attrib['name'] == 'barcode_geom'
-    bar_geom.attrib['pos'] = f'0 0 {size[2]/9}' # DO NOT TOUCH 9. ITS GOOD
-    bar_size = [BARCODE_SHRINKAGE*dim for dim in size]
-    tmp = bar_size[0]
-    bar_size[0] = bar_size[1]
-    bar_size[1] = tmp
-    bar_geom.attrib['size'] = list_to_str(bar_size)
+    # bar_geom = geoms[1]
+    # assert bar_geom.attrib['name'] == 'barcode_geom'
+    # bar_geom.attrib['pos'] = f'0 0 {size[2]/9}' # DO NOT TOUCH 9. ITS GOOD
+    # bar_size = [BARCODE_SHRINKAGE*dim for dim in size]
+    # tmp = bar_size[0]
+    # bar_size[0] = bar_size[1]
+    # bar_size[1] = tmp
+    # bar_geom.attrib['size'] = list_to_str(bar_size)
+
     with open(GENERATED_PATH+name+'.xml', 'wb') as out:
         print(f'saving to {GENERATED_PATH+name}.xml')
         result.write(out)
@@ -91,7 +92,7 @@ def main():
         pass
     os.mkdir(GENERATED_PATH)
     # load template
-    template = ET.parse('./template_pack.xml')
+    template = ET.parse('./template_box.xml')
     for size_name, size in POSSIBLE_SIZES.items():
         for r_id, r_val in enumerate(POSSIBLE_REDS):
             for g_id, g_val in enumerate(POSSIBLE_GREENS):
