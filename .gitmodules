@@ -3,10 +3,10 @@
 	url = https://github.com/vmanoj1996/mujoco-demo/
 [submodule "src/simulation_api"]
 	path = src/simulation_api
-	url = https://saladwithgrass:y8FK25CB_mGR74jKmV4h@wavegit.mipt.ru/starkit.edu/simulation_api.git
+	url = https://wavegit.mipt.ru/starkit.edu/simulation_api.git
 [submodule "src/starkit_msgs"]
 	path = src/starkit_msgs
-	url = https://saladwithgrass:y8FK25CB_mGR74jKmV4h@wavegit.mipt.ru/starkit/starkit_msgs.git
+	url = https://wavegit.mipt.ru/starkit/starkit_msgs.git
 [submodule "src/robot_descriptions"]
 	path = src/robot_descriptions
-	url = https://saladwithgrass:y8FK25CB_mGR74jKmV4h@wavegit.mipt.ru/wb_olympiad/wb_olymp_mjcf.git
+	url = https://wavegit.mipt.ru/wb_olympiad/wb_olymp_mjcf.git
