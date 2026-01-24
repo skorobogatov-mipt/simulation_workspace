@@ -7,8 +7,15 @@
     </asset>
     <worldbody>
         <body name="box_big_id3_rgb002" pos="0 0 0">
-            <geom name="pack_geom" pos="0 0 0" type="box" size="0.025 0.15 0.1 " rgba="0.5 0.4 0.4 1 " />
-            <geom name="barcode_geom" pos="0 0 0.011111111111111112" type="box" size="0.135 0.022500000000000003 0.09000000000000001 " euler="0 0 -1.5755" material="barcode_material" />
+            <geom name="pack_geom" pos="0 0 0" type="box" size="0.025 0.15 0.1 " rgba="0.5 0.4 0.4 1 " friction="1 1 1" mass="0.001" />
+            
+            
+            
+            
+            
+            
+            
+            
         </body>
     </worldbody>
 </mujoco>
